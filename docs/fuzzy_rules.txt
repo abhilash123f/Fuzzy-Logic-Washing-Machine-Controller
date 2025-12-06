@@ -1,0 +1,28 @@
+Fuzzy Logic Washing Machine Rules
+
+INPUTS:
+1. Dirtiness (0-10)
+   - Low: 0-5
+   - Medium: 2-8
+   - High: 5-10
+
+2. LoadSize (0-10)
+   - Small: 0-4
+   - Medium: 2-8
+   - Large: 6-10
+
+OUTPUT:
+WashTime (10-60 minutes)
+   - Short: 10-25 min
+   - Normal: 15-35 min
+   - Long: 30-50 min
+   - VeryLong: 45-60 min
+
+RULES:
+1. IF Dirtiness is Low AND LoadSize is Small THEN WashTime is Short
+2. IF Dirtiness is Low AND LoadSize is Medium THEN WashTime is Normal
+3. IF Dirtiness is Medium AND LoadSize is Small THEN WashTime is Normal
+4. IF Dirtiness is Medium AND LoadSize is Medium THEN WashTime is Normal
+5. IF Dirtiness is Medium AND LoadSize is Large THEN WashTime is Long
+6. IF Dirtiness is High AND LoadSize is Medium THEN WashTime is Long
+7. IF Dirtiness is High AND LoadSize is Large THEN WashTime is VeryLong
